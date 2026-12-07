@@ -61,7 +61,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7.0.1
-      - uses: astral-sh/setup-uv@v10.3.3
+      - uses: astral-sh/setup-uv@v10.4.0
         with:
           version: "0.13.6"
       - uses: extractions/setup-just@v4.0.0
@@ -124,7 +124,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7.0.1
       # uvx runs git-cliff for the changelog checks.
-      - uses: astral-sh/setup-uv@v10.3.3
+      - uses: astral-sh/setup-uv@v10.4.0
         with:
           version: "0.13.6"
       - uses: extractions/setup-just@v4.0.0
@@ -155,7 +155,7 @@ jobs:
           - { lang: cpp, kind: app }
     steps:
       - uses: actions/checkout@v7.0.1
-      - uses: astral-sh/setup-uv@v10.3.3
+      - uses: astral-sh/setup-uv@v10.4.0
         with:
           version: "0.13.6"
       - uses: extractions/setup-just@v4.0.0
