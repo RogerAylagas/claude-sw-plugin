@@ -61,7 +61,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7.0.1
-      - uses: astral-sh/setup-uv@v10.3.3
+      - uses: astral-sh/setup-uv@v10.4.2
         with:
           version: "0.13.6"
       - uses: extractions/setup-just@v4.0.0
@@ -82,7 +82,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7.0.1
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: "24.22.1"
       - uses: extractions/setup-just@v4.0.0
@@ -124,7 +124,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7.0.1
       # uvx runs git-cliff for the changelog checks.
-      - uses: astral-sh/setup-uv@v10.3.3
+      - uses: astral-sh/setup-uv@v10.4.2
         with:
           version: "0.13.6"
       - uses: extractions/setup-just@v4.0.0
@@ -155,13 +155,13 @@ jobs:
           - { lang: cpp, kind: app }
     steps:
       - uses: actions/checkout@v7.0.1
-      - uses: astral-sh/setup-uv@v10.3.3
+      - uses: astral-sh/setup-uv@v10.4.2
         with:
           version: "0.13.6"
       - uses: extractions/setup-just@v4.0.0
         with:
           just-version: "1.59.0"
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         if: matrix.lang == 'typescript'
         with:
           node-version: "24.22.1"
